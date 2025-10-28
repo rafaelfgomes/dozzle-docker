@@ -18,6 +18,9 @@ services:
       #
       # Uncomment to enable authentication. See https://dozzle.dev/guide/authentication
       - DOZZLE_AUTH_PROVIDER=simple
+    secrets:
+      - source: users
+        target: ./users.yml
     restart: unless-stopped
 
 secrets:
