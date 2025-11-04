@@ -20,8 +20,10 @@ services:
       - DOZZLE_AUTH_PROVIDER=simple
     secrets:
       - source: users
-        target: ./users.yml
+        target: /data/users.yml
     restart: unless-stopped
+    networks:
+      - net
 
 secrets:
   users:
